@@ -7,8 +7,13 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class RememberController {
 
-    @GetMapping("/remember")
-    public ResponseEntity<String> remember() {
+    @GetMapping("/hello")
+    public ResponseEntity<String> helloWorld() {
         return ResponseEntity.ok("Hello World");
+    }
+
+    @GetMapping("/demo")
+    public ResponseEntity<String> demo() {
+        return ResponseEntity.ok("New endpoint to test CI");
     }
 }
